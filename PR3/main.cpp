@@ -8,13 +8,13 @@ int main() {
     std::string lastName;
     size_t maxLength;
 
-    std::cout << "Ââåäèòå èìÿ: ";
+    std::cout << "Ã‚Ã¢Ã¥Ã¤Ã¨Ã²Ã¥ Ã¨Ã¬Ã¿: ";
     std::cin >> firstName;
 
-    std::cout << "Ââåäèòå ôàìèëèþ: ";
+    std::cout << "Ã‚Ã¢Ã¥Ã¤Ã¨Ã²Ã¥ Ã´Ã Ã¬Ã¨Ã«Ã¨Ã¾: ";
     std::cin >> lastName;
 
-    std::cout << "Ââåäèòå ìàêñèìàëüíóþ äëèíó ïàðîëÿ: ";
+    std::cout << "Ã‚Ã¢Ã¥Ã¤Ã¨Ã²Ã¥ Ã¬Ã ÃªÃ±Ã¨Ã¬Ã Ã«Ã¼Ã­Ã³Ã¾ Ã¤Ã«Ã¨Ã­Ã³ Ã¯Ã Ã°Ã®Ã«Ã¿: ";
     std::cin >> maxLength;
 
     std::string password = "";
@@ -32,7 +32,7 @@ int main() {
         }
     }
 
-    std::cout << "Ñãåíåðèðîâàííûé ïàðîëü: " << password << std::endl;
+    std::cout << "Ã‘Ã£Ã¥Ã­Ã¥Ã°Ã¨Ã°Ã®Ã¢Ã Ã­Ã­Ã»Ã© Ã¯Ã Ã°Ã®Ã«Ã¼: " << password << std::endl;
 
     return 0;
 }
