@@ -33,7 +33,7 @@ int main() {
         const char* status = (got == tests[i].expected) ? "OK  " : "FAIL";
         std::cout << status << " GCD(" << tests[i].a << ", " << tests[i].b
                   << ") = " << got
-                  << " (been expected " << tests[i].expected << ") — "
+                  << " (been expected " << tests[i].expected << ") â€” "
                   << tests[i].note << '\n';
     }
     return 0;
