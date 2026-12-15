@@ -24,13 +24,13 @@ void pushFront(Node*& head, const Book& b) {
 
 void printList(const Node* head) {
     if (head == nullptr) {
-        cout << "Список пуст.\n";
+        cout << "Г‘ГЇГЁГ±Г®ГЄ ГЇГіГ±ГІ.\n";
         return;
     }
-    cout << left << setw(30) << "Название"
-         << setw(20) << "Автор"
-         << setw(10) << "Год"
-         << setw(10) << "Цена" << "\n";
+    cout << left << setw(30) << "ГЌГ Г§ГўГ Г­ГЁГҐ"
+         << setw(20) << "ГЂГўГІГ®Г°"
+         << setw(10) << "ГѓГ®Г¤"
+         << setw(10) << "Г–ГҐГ­Г " << "\n";
     cout << string(70, '-') << "\n";
 
     for (const Node* p = head; p != nullptr; p = p->next) {
@@ -67,23 +67,23 @@ int main() {
 
     Node* head = nullptr;
 
-    pushFront(head, {"Мастер и Маргарита", "М. Булгаков", 1967, 550.0});
-    pushFront(head, {"Преступление и наказание", "Ф. Достоевский", 1866, 420.5});
-    pushFront(head, {"Война и мир", "Л. Толстой", 1869, 890.0});
-    pushFront(head, {"Евгений Онегин", "А. Пушкин", 1833, 310.9});
-    pushFront(head, {"Тихий Дон", "М. Шолохов", 1928, 760.0});
+    pushFront(head, {"ГЊГ Г±ГІГҐГ° ГЁ ГЊГ Г°ГЈГ Г°ГЁГІГ ", "ГЊ. ГЃГіГ«ГЈГ ГЄГ®Гў", 1967, 550.0});
+    pushFront(head, {"ГЏГ°ГҐГ±ГІГіГЇГ«ГҐГ­ГЁГҐ ГЁ Г­Г ГЄГ Г§Г Г­ГЁГҐ", "Г”. Г„Г®Г±ГІГ®ГҐГўГ±ГЄГЁГ©", 1866, 420.5});
+    pushFront(head, {"Г‚Г®Г©Г­Г  ГЁ Г¬ГЁГ°", "Г‹. Г’Г®Г«Г±ГІГ®Г©", 1869, 890.0});
+    pushFront(head, {"Г…ГўГЈГҐГ­ГЁГ© ГЋГ­ГҐГЈГЁГ­", "ГЂ. ГЏГіГёГЄГЁГ­", 1833, 310.9});
+    pushFront(head, {"Г’ГЁГµГЁГ© Г„Г®Г­", "ГЊ. ГГ®Г«Г®ГµГ®Гў", 1928, 760.0});
 
-    cout << "Список книг:\n";
+    cout << "Г‘ГЇГЁГ±Г®ГЄ ГЄГ­ГЁГЈ:\n";
     printList(head);
 
     Node* mostExpensive = findMostExpensive(head);
     if (mostExpensive != nullptr) {
-        cout << "\nСамая дорогая книга:\n";
+        cout << "\nГ‘Г Г¬Г Гї Г¤Г®Г°Г®ГЈГ Гї ГЄГ­ГЁГЈГ :\n";
         cout << "  \"" << mostExpensive->data.title
-             << "\" — " << mostExpensive->data.author
-             << ", " << mostExpensive->data.year << " г., "
+             << "\" вЂ” " << mostExpensive->data.author
+             << ", " << mostExpensive->data.year << " ГЈ., "
              << fixed << setprecision(2)
-             << mostExpensive->data.price << " руб.\n";
+             << mostExpensive->data.price << " Г°ГіГЎ.\n";
     }
 
     deleteList(head);
